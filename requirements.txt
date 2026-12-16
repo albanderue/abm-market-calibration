@@ -1,0 +1,8 @@
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+numba==0.60.0
+matplotlib==3.9.4
+scikit-learn==1.6.1
+yfinance==0.2.58
+ipykernel==6.31.0
