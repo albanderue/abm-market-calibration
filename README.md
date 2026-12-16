@@ -2,7 +2,7 @@
 
 Can a simple market model be calibrated, and can it predict returns?
 
-This work comes from a group project in financial mathematics at CentraleSupélec (ST4, group 4): Alban Derue, Pierre-Aloyse Fuchs-Cansell, Sacha Jarnet, Baptiste Alonso and Niven Yem Enyegue. **I later redid the whole project on my own to refresh my knowledge. This repository contains that solo version**, so its data and figures differ from those of our group presentation.
+This work comes from a group project in financial mathematics at CentraleSupélec (ST4, group 4): Alban Derue, Pierre-Aloyse Fuchs-Cansell, Sacha Jarnet, Baptiste Alonso and Niven Yem Enyegue. **I later redid the whole project on my own to refresh my knowledge. This repository contains that solo version**, so its data and figures differ from those of our [group presentation](docs/ABM_Project_Presentation.pdf).
 
 ## The model
 
@@ -31,6 +31,7 @@ notebooks/
   01_calibration_gmm.ipynb     calibration, sloppiness, neural-network surrogate
   02_prediction.ipynb          path fit, signal-to-noise ratio, S&P 500 backtest
   03_trader_behaviour.ipynb    classification of real traders
+docs/               slides of the original group presentation
 data/               input files (not versioned, see data/README.md)
 ```
 
